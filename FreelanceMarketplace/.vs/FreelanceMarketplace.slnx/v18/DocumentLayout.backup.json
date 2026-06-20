@@ -1,0 +1,593 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\project\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\project\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FreelanceHubDB/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614140922_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FreelanceMarketplace\\Migrations\\20260614140922_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614124520_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FreelanceMarketplace\\Migrations\\20260614124520_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\project\\myprojects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\project\\myprojects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\viewmodels\\project\\createprojectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\viewmodels\\project\\createprojectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\freelancer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\freelancer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\controllers\\freelancercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\controllers\\freelancercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\migrations\\20260614144003_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\migrations\\20260614144003_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\client\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\client\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\viewmodels\\auth\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\viewmodels\\auth\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\freelancemarketplace.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\freelancemarketplace.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\viewmodels\\auth\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\viewmodels\\auth\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\viewmodels\\auth\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\viewmodels\\auth\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\projectattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\projectattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|c:\\users\\asad\\desktop\\6th semester\\web lab\\project\\freelancemarketplace\\freelancemarketplace\\models\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0461AB74-0391-A1A3-5FF0-938F6203ADF2}|FreelanceMarketplace\\FreelanceMarketplace.csproj|solutionrelative:freelancemarketplace\\models\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Project\\Create.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Project\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Project\\Create.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Project\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T15:09:46.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyProjects.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Project\\MyProjects.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Project\\MyProjects.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Project\\MyProjects.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Project\\MyProjects.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T14:58:17.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:54:33.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateProjectViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Project\\CreateProjectViewModel.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\ViewModels\\Project\\CreateProjectViewModel.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Project\\CreateProjectViewModel.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\ViewModels\\Project\\CreateProjectViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T15:02:33.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Freelancer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Freelancer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Freelancer\\Dashboard.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Freelancer\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T15:25:31.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FreelancerController.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\FreelancerController.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Controllers\\FreelancerController.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\FreelancerController.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Controllers\\FreelancerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T15:24:16.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:43:44.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFsAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T12:52:47.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Program.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Program.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Program.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAowFAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:40:44.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260614144003_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614144003_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Migrations\\20260614144003_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614144003_InitialCreate.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Migrations\\20260614144003_InitialCreate.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAQwFsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:40:03.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Client\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Client\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Client\\Dashboard.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Client\\Dashboard.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T14:44:39.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAIMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:08:17.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T14:44:23.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Auth\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\ViewModels\\Auth\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Auth\\RegisterViewModel.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\ViewModels\\Auth\\RegisterViewModel.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:58:22.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:05:03.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\appsettings.Development.json",
+              "RelativeToolTip": "FreelanceMarketplace\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T13:39:13.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.AspNetUsers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FreelanceHubDB/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FreelanceHubDB/True/SqlTable/dbo.AspNetUsers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-14T13:59:33.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FreelanceMarketplace.csproj",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\FreelanceMarketplace.csproj",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\FreelanceMarketplace.csproj",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\FreelanceMarketplace.csproj",
+              "RelativeToolTip": "FreelanceMarketplace\\FreelanceMarketplace.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-14T14:20:59.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:48:06.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260614140922_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614140922_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Migrations\\20260614140922_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614140922_InitialCreate.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Migrations\\20260614140922_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:09:23.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAowH0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T13:55:39.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:53:52.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Auth\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\ViewModels\\Auth\\ProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Auth\\ProfileViewModel.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\ViewModels\\Auth\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:01:52.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T13:12:04.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Auth\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\ViewModels\\Auth\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\ViewModels\\Auth\\LoginViewModel.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\ViewModels\\Auth\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:59:53.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvy8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T13:10:58.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "FreelanceMarketplace\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv2AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T13:10:24.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260614124520_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614124520_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Migrations\\20260614124520_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Migrations\\20260614124520_InitialCreate.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Migrations\\20260614124520_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:45:21.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:13:25.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\appsettings.json",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\appsettings.json",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\appsettings.json",
+              "RelativeToolTip": "FreelanceMarketplace\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T12:30:58.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Project.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:09:16.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProjectAttachment.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\ProjectAttachment.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\ProjectAttachment.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\ProjectAttachment.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\ProjectAttachment.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:11:58.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Review.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\Review.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA1wCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:10:51.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Category.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:07:03.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Notification.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:11:23.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Bid.cs",
+              "DocumentMoniker": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Bid.cs",
+              "RelativeDocumentMoniker": "FreelanceMarketplace\\Models\\Bid.cs",
+              "ToolTip": "C:\\Users\\ASAD\\Desktop\\6th Semester\\WEB lab\\Project\\FreelanceMarketplace\\FreelanceMarketplace\\Models\\Bid.cs",
+              "RelativeToolTip": "FreelanceMarketplace\\Models\\Bid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:10:01.633Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
